@@ -9,14 +9,12 @@ public class Libro {
     private CasaEdittrice casaEdittrice;
     private Supporto supporto;
     private int numeroPagine;
-    private Stato stato;
-    private Date dataAcquisto;
-    private Date dataFine;
     private Serie serie;
     private int numeroSerie;
     private BookClub bookclub;
     private Sfida sfida;
     private Tipologia tipologia;
+    private Date dataAcquisto;
 
     public Libro(String nome, Autore[] autori, CasaEdittrice casaEdittrice, int numeroPagine, Supporto supporto) {
         this.nome = nome;
@@ -24,7 +22,6 @@ public class Libro {
         this.casaEdittrice = casaEdittrice;
         this.numeroPagine = numeroPagine;
         this.supporto = supporto;
-        this.stato = Stato.TSUNDOKU;
     }
 
     public String getNome() {
@@ -55,13 +52,6 @@ public class Libro {
         return supporto;
     }
 
-    public Stato getStato() {
-        return stato;
-    }
-
-    public void setStato(Stato stato) {
-        this.stato = stato;
-    }
 
     public void setSupporto(Supporto supporto) {
         this.supporto = supporto;
@@ -83,13 +73,7 @@ public class Libro {
         this.dataAcquisto = dataAcquisto;
     }
 
-    public Date getDataFine() {
-        return dataFine;
-    }
 
-    public void setDataFine(Date dataFine) {
-        this.dataFine = dataFine;
-    }
 
     public Serie getSerie() {
         return serie;
